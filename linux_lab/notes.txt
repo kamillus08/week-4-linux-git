@@ -1,0 +1,13 @@
+Which commands failed without an extra flag, and what did the error messages say?
+the once targeting a directory with something inside
+Why did mv accept a directory without a flag, while cp and rm refused to touch one?
+mv doesnt touch the inside of a directory whilst cp and rm would effect the inside therefore require extra flags to overcome that.
+What do . and .. mean in the output of ls -a ?
+. means current directory
+.. meand parent directory
+Did any command ask for confirmation before deleting? Which flag would change that?
+No but -i would ask you to confirm that choice.
+Where do deleted files go on Linux? Is there a recycle bin in the terminal?
+They just get deleted and there is no recycle bin equivilate in the terminal, and rather goes to the desktop trash folder
+What does ls -l show that plain ls hides?
+it shows all hiden files
