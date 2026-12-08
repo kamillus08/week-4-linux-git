@@ -1,0 +1,15 @@
+README.md
+data
+notes
+src
+structure.txt
+
+week4/data:
+linux_backup.md
+
+week4/notes:
+linux.md
+linux_commands.md
+
+week4/src:
+indexing.py
